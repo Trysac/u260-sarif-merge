@@ -7,8 +7,10 @@ Merge SARIF 2.1.0 logs from multiple scanners into one de-duplicated log with ba
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-pip install trysac-sarif-merge
+pip install "git+https://github.com/Trysac/u260-sarif-merge"
 ```
 
 ## Usage
