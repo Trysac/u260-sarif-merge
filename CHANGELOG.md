@@ -9,5 +9,6 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Added
 
+- Added the `skill/sarif-merge/` agent skill (`SKILL.md`, references and a standalone script) to merge SARIF logs and compare them with a baseline.
 - Added SARIF 2.1.0 merge, deduplication and baseline comparison.
 - Initial project structure from the factory utility template.

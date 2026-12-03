@@ -35,4 +35,8 @@ sarif-merge merge a.sarif b.sarif --output merged.sarif
 sarif-merge baseline current.sarif baseline.sarif --output compared.sarif --fail-on-new
 ```
 
+## Agent skill
+
+`skill/sarif-merge/` is an Agent Skill (`SKILL.md`) for Claude Code, Codex and Cursor. It lets an agent merge SARIF files and compare them with a baseline using a single standard-library script (`scripts/sarif_merge.py`), without installing this package. Copy the folder into your agent's skills directory.
+
 Consult the [documentation](docs/) for further details.
