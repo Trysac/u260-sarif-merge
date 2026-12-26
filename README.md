@@ -3,7 +3,6 @@
 Merge SARIF 2.1.0 logs from multiple scanners into one de-duplicated log with baseline states.
 
 [![CI](https://github.com/Trysac/u260-sarif-merge/workflows/CI/badge.svg)](https://github.com/Trysac/u260-sarif-merge/actions)
-[![PyPI version](https://badge.fury.io/py/trysac-sarif-merge.svg)](https://badge.fury.io/py/trysac-sarif-merge)
 
 ## Installation
 

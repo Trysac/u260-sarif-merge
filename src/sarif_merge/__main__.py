@@ -135,3 +135,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     except (OSError, SarifError, json.JSONDecodeError) as e:
         logger.error("error: %s", e)
         return 2
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
